@@ -118,6 +118,7 @@
 	config = features/wifi/wifi-pci.scc
 	config = features/wifi/wifi-sdio.scc
 	config = features/wifi/wifi-common.scc
+	config = features/iwd/iwd-crypto.scc
 	config = features/usb-net/usb-net.scc
 	config = features/lxc/lxc-enable.scc
 	config = features/pci-iov/pci-iov.scc
