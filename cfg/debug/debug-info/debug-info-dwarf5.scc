@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: MIT
+define KFEATURE_DESCRIPTION "Enable DWARF5 debug information"
+define KFEATURE_COMPATIBILITY all
+
+include debug-info.scc
+kconf non-hardware debug-info-dwarf5.cfg
