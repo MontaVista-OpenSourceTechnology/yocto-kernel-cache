@@ -49,6 +49,13 @@
 	config = cfg/debug/syzkaller/debug-syzkaller.scc
 	config = cfg/debug/fault-inject/debug-fault-injection-debugfs.scc
 	config = cfg/debug/kcsan/debug-kcsan.scc
+	config = cfg/debug/debug-info/debug-info-dwarf5.scc
+	config = cfg/debug/drm/debug-modeset-lock.scc
+	config = cfg/debug/lock_hang/debug-lockup.scc
+	config = cfg/debug/rcu/debug-rcu-stall-cputime.scc
+	config = cfg/debug/tracer/debug-dynamic-ftrace.scc
+	config = cfg/debug/tracer/debug-fprobe.scc
+	config = cfg/debug/ubsan/debug-ubsan.scc
 	config = cfg/container.scc
 	config = cfg/vmware-guest.scc
 	config = cfg/docker.scc
