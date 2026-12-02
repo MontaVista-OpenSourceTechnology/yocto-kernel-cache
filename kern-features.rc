@@ -229,6 +229,8 @@
 	config = features/can/m_can.scc
 	config = features/can/can.scc
 	config = features/stm/stm.scc
+	config = features/coresight/coresight-debug.scc
+	config = features/coresight/etm4x-impdef.scc
 	config = features/backlight/backlight.scc
 	config = features/misc/bosch-pressure-sensor-i2c.scc
 	config = features/mtd/mtd.scc
