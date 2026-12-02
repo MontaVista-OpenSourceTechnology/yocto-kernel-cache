@@ -123,6 +123,8 @@
 	config = features/mpx/mpx.scc
 	config = features/igb/igb.scc
 	config = features/stm/stm.scc
+	config = features/coresight/coresight-debug.scc
+	config = features/coresight/etm4x-impdef.scc
 	config = features/nf_tables/nf_tables.scc
 	config = features/nf_tables/nft_test.scc
 	config = features/cgroups/cgroups.scc
